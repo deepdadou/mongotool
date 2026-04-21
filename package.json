@@ -1,0 +1,26 @@
+{
+  "name": "@mazhu/mongotool",
+  "version": "1.0.0",
+  "description": "Simple MongoDB database management CLI tool",
+  "main": "src/index.js",
+  "bin": {
+    "mongotool": "bin/mongotool.js"
+  },
+  "scripts": {
+    "start": "node bin/mongotool.js"
+  },
+  "keywords": [
+    "mongodb",
+    "cli",
+    "database",
+    "mongo",
+    "management"
+  ],
+  "author": "Mike Wang",
+  "license": "MIT",
+  "dependencies": {
+    "mongodb": "^6.3.0",
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0"
+  }
+}
